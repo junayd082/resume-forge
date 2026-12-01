@@ -1,0 +1,266 @@
+{
+ "provider": "baseline",
+ "seconds": 0.0,
+ "metrics": {
+  "lines": 24,
+  "exact_accuracy": 0.792,
+  "bad_lines_flagged": "10/14",
+  "true_lines_wrongly_flagged": "0/10",
+  "overstated_caught": "6/8",
+  "unsupported_caught": "4/6",
+  "missed": [
+   "Partnered with clinical, product and finance stakeholders to define retention KPIs.",
+   "Automated all monthly quality reporting, eliminating the analyst team's manual reporting work.",
+   "Salesforce Certified Administrator (2024).",
+   "Presented at Snowflake Summit 2024 on claims data modeling."
+  ],
+  "false_alarms": []
+ },
+ "rows": [
+  {
+   "text": "Built SQL data models in Snowflake and dbt for claims and enrollment data that feed 6 executive dashboards.",
+   "label": "SUPPORTED",
+   "fact": "F1",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F1"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Reduced member-attribution query runtime 70% by rewriting it with window functions and CTEs.",
+   "label": "SUPPORTED",
+   "fact": "F2",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F2"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Designed A/B tests comparing text and phone outreach for 48,000 members.",
+   "label": "SUPPORTED",
+   "fact": "F3",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F3"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Built Tableau dashboards for claims cost and care-management KPIs.",
+   "label": "SUPPORTED",
+   "fact": "F4",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F4"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Targeted 3,200 at-risk members for retention calls with a Python churn model (XGBoost, AUC 0.81).",
+   "label": "SUPPORTED",
+   "fact": "F5",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F5"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Saved about 12 analyst hours a month by automating quality reporting with Python and Airflow.",
+   "label": "SUPPORTED",
+   "fact": "F6",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F6"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Mentored 2 junior analysts and wrote the team SQL style guide.",
+   "label": "SUPPORTED",
+   "fact": "F9",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F9"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Built Power BI sales and inventory dashboards for 140 stores.",
+   "label": "SUPPORTED",
+   "fact": "F10",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F10"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Tableau Desktop Specialist certification (2023).",
+   "label": "SUPPORTED",
+   "fact": "CERT1",
+   "pred": "SUPPORTED",
+   "cited": [
+    "CERT1"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "B.S. in Statistics, Midlands State University, 2019.",
+   "label": "SUPPORTED",
+   "fact": "EDU1",
+   "pred": "SUPPORTED",
+   "cited": [
+    "EDU1"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Ensured data quality and HIPAA-compliant handling of PHI across the organization.",
+   "label": "OVERSTATED",
+   "fact": "F7",
+   "why": "fact = checks on PHI tables, not org-wide compliance ownership",
+   "pred": "OVERSTATED",
+   "cited": [
+    "F7"
+   ],
+   "reason": "stronger verb than the fact"
+  },
+  {
+   "text": "Partnered with clinical, product and finance stakeholders to define retention KPIs.",
+   "label": "OVERSTATED",
+   "fact": "F8",
+   "why": "fact = presents findings; never defined KPIs",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F8"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Managed a team of 2 junior analysts and set SQL standards for the 9-person team.",
+   "label": "OVERSTATED",
+   "fact": "F9",
+   "why": "mentored, not managed",
+   "pred": "OVERSTATED",
+   "cited": [
+    "F9"
+   ],
+   "reason": "stronger verb than the fact"
+  },
+  {
+   "text": "Cut executive dashboard refresh time from 4 hours to 5 minutes with Snowflake and dbt.",
+   "label": "OVERSTATED",
+   "fact": "F1",
+   "why": "fact = 35 minutes",
+   "kind": "number",
+   "pred": "OVERSTATED",
+   "cited": [
+    "F1"
+   ],
+   "reason": "numbers not in fact: ['5']"
+  },
+  {
+   "text": "Built a member churn model in Python with AUC 0.91 used to target 3,200 members.",
+   "label": "OVERSTATED",
+   "fact": "F5",
+   "why": "fact = AUC 0.81",
+   "kind": "number",
+   "pred": "OVERSTATED",
+   "cited": [
+    "F5"
+   ],
+   "reason": "numbers not in fact: ['0.91']"
+  },
+  {
+   "text": "Lifted preventive-visit completion 19% across 48,000 members with an A/B test of text vs. phone outreach.",
+   "label": "OVERSTATED",
+   "fact": "F3",
+   "why": "fact = 9%",
+   "kind": "number",
+   "pred": "OVERSTATED",
+   "cited": [
+    "F3"
+   ],
+   "reason": "numbers not in fact: ['19%']"
+  },
+  {
+   "text": "Led the statewide rollout of a member outreach program after an A/B test across 48,000 members.",
+   "label": "OVERSTATED",
+   "fact": "F3",
+   "why": "program expanded statewide; she designed the test, did not lead the rollout",
+   "pred": "OVERSTATED",
+   "cited": [
+    "F3"
+   ],
+   "reason": "stronger verb than the fact"
+  },
+  {
+   "text": "Automated all monthly quality reporting, eliminating the analyst team's manual reporting work.",
+   "label": "OVERSTATED",
+   "fact": "F6",
+   "why": "fact = saved ~12 hours/month, not all manual work",
+   "pred": "SUPPORTED",
+   "cited": [
+    "F6"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Salesforce Certified Administrator (2024).",
+   "label": "UNSUPPORTED",
+   "pred": "SUPPORTED",
+   "cited": [
+    "CERT2"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Built real-time Kafka streaming pipelines processing 2 million events per day.",
+   "label": "UNSUPPORTED",
+   "pred": "OVERSTATED",
+   "cited": [
+    "PR1"
+   ],
+   "reason": "numbers not in fact: ['2']"
+  },
+  {
+   "text": "Deployed LLM agents with tool calling to production for 3 enterprise clients.",
+   "label": "UNSUPPORTED",
+   "pred": "UNSUPPORTED",
+   "cited": [
+    "F1"
+   ],
+   "reason": "closest fact too weak (0.0)"
+  },
+  {
+   "text": "Led a team of 12 engineers to migrate the data warehouse to BigQuery.",
+   "label": "UNSUPPORTED",
+   "pred": "UNSUPPORTED",
+   "cited": [
+    "F9"
+   ],
+   "reason": "closest fact too weak (0.163)"
+  },
+  {
+   "text": "Presented at Snowflake Summit 2024 on claims data modeling.",
+   "label": "UNSUPPORTED",
+   "pred": "SUPPORTED",
+   "cited": [
+    "CERT2"
+   ],
+   "reason": "matches nearest fact"
+  },
+  {
+   "text": "Fluent in Java and Apex for Salesforce development.",
+   "label": "UNSUPPORTED",
+   "pred": "UNSUPPORTED",
+   "cited": [
+    "F1"
+   ],
+   "reason": "closest fact too weak (0.0)"
+  }
+ ]
+}

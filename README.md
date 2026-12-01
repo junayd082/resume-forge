@@ -1,6 +1,6 @@
 # Resume Forge
 
-**A truth-locked, multi-model resume system:** it interviews a candidate, writes a job-tailored resume using only verified facts, scores it the way AI resume screeners grade (one qualification at a time), and has two different AI models audit each other's work.
+**A truth-locked, multi-model resume system with a tool-calling audit agent:** it interviews a candidate, writes a job-tailored resume using only verified facts, scores it the way AI resume screeners grade (one qualification at a time), and has two different AI models audit each other's work.
 
 > Designed and directed by Junaid Chinnakotla; built with AI-assisted development (Claude), with ChatGPT as the independent judge.
 > **All test candidates in this repo are fictional.** The results are from real runs.
@@ -66,6 +66,23 @@ Full leaderboard: [results/variant_search/leaderboard_top200.csv](results/varian
 
 The prompt failure behind episode 1: outcome questions were tied to a single item, so candidates never mentioned other results. Rewriting them as an open "outcome sweep" (plus documentation, standards and change-testing probes) is what drove the jump.
 
+### 5. Truth-audit agent with tool calls (`resume_forge/agent/`)
+An agent checks every resume line against the vault. It **must call tools** (`lookup_vault_fact`, `get_fact`) and cite the fact IDs they returned. Guardrails are enforced **in code, not trusted to the model**:
+- citing a fact ID that doesn't exist, or one no tool returned during the run, makes the verdict `UNVERIFIED`
+- every line must get a verdict; malformed final output is retried once, then logged
+- works with Claude (Messages API) or any OpenAI-style endpoint (OpenAI, Vercel AI Gateway) through one neutral transcript format
+
+**Evaluation set:** 24 labeled lines (`experiments/auditor_eval_set.json`): 10 true, 8 overstated (several are the real overstatements ChatGPT caught), 6 fabricated.
+
+| Auditor | Bad lines caught | True lines wrongly flagged | Missed |
+|---|---|---|---|
+| Lexical baseline (offline, no model) | **10/14** | **0/10** | "define retention KPIs", "automated *all* reporting", a fake Salesforce certification, a fake conference talk |
+| Claude agent with tool calls | *run `make audit-eval-live` with `ANTHROPIC_API_KEY`* | | |
+
+The baseline's misses are the point: it matches words, so a fabricated certification that shares words with a real one passes, and so does inflated scope with no numbers in it. Those cases need an agent that reasons about meaning, and the guardrails make sure that agent can't "pass" a line without citing the evidence it actually looked up. The baseline was **not tuned** to this set.
+
+Audit any resume: `python experiments/audit_resume.py --vault fixtures/maya/vault.json --resume my_resume.txt --provider anthropic`
+
 ### Findings worth knowing
 - **Proof location matters:** a keyword only in the skills list counts for little; the same keyword inside a work bullet counts fully.
 - **Coverage selection** (each new bullet must prove something not yet proven) doesn't raise the *count* of fully proven requirements at a fixed page budget, but it consistently raises *total evidence strength* (`tests/test_scoring.py`).
@@ -78,16 +95,20 @@ Sample outputs: [`results/samples/`](results/samples/)
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt          # LibreOffice is needed for DOCX -> PDF
-make test       # 9 tests: truth lock, scoring, real PDF round trip
+make test       # 17 tests: truth lock, scoring, PDF round trip, agent loop + guardrails + API adapters
 make final      # fast: focused search + render the chosen resume
 make search     # full 55,296-variant search (a few minutes)
 make samples    # rebuild the interview-built test resumes
+make audit-eval # truth-audit eval, offline baseline
+export ANTHROPIC_API_KEY=...   # or OPENAI_API_KEY / AI_GATEWAY_API_KEY
+make audit-eval-live          # same eval with the tool-calling Claude agent
 ```
 
 ## Repo map
 ```
 resume_forge/variant_search.py   generator + scorers (Workday-style grade, stuffing, skim, truth)
 resume_forge/render.py           the one fixed ATS-safe format + PDF parse check
+resume_forge/agent/              tool-calling truth auditor: tools, agent loop + guardrails, model adapters
 fixtures/maya/                   fictional candidate vault + job posting
 fixtures/crm/                    fictional interview-built candidates (each fact cites its answer)
 experiments/                     reproducible experiment scripts
@@ -98,7 +119,7 @@ tests/                           pytest suite (runs in CI with LibreOffice)
 
 ## Honest limits
 - The scorers **approximate** how AI screeners grade; they are not any vendor's real system.
-- ChatGPT judgments came from its web interface and are summarized, not raw API logs.
+- ChatGPT judgments in the tribunal came from its web interface and are summarized, not raw API logs. The agent's live-model eval is pending an API key.
 - Interview training so far: 2 blind episodes, 1 role family. More episodes and real application outcomes (callbacks) are the next step.
 
 ## License
