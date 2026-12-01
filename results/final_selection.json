@@ -1,0 +1,144 @@
+{
+ "candidates_tried": 216,
+ "with_all_requirements_proven": 72,
+ "top5": [
+  {
+   "cfg": {
+    "selection": "coverage",
+    "j2_bullets": 3,
+    "intern": false,
+    "skills_order": "jd",
+    "skills_first": true,
+    "stuffing": false,
+    "phrasing": "impact",
+    "j1_bullets": 9,
+    "summary": "tribunal",
+    "headline": "generic",
+    "projects": 1,
+    "order": "coverage"
+   },
+   "full": 13,
+   "of": 13,
+   "total": 0.8984,
+   "grade": "A",
+   "lines": 42
+  },
+  {
+   "cfg": {
+    "selection": "coverage",
+    "j2_bullets": 3,
+    "intern": false,
+    "skills_order": "jd",
+    "skills_first": true,
+    "stuffing": false,
+    "phrasing": "impact",
+    "j1_bullets": 9,
+    "summary": "tribunal",
+    "headline": "generic",
+    "projects": 1,
+    "order": "priority"
+   },
+   "full": 13,
+   "of": 13,
+   "total": 0.8984,
+   "grade": "A",
+   "lines": 42
+  },
+  {
+   "cfg": {
+    "selection": "coverage",
+    "j2_bullets": 3,
+    "intern": false,
+    "skills_order": "jd",
+    "skills_first": true,
+    "stuffing": false,
+    "phrasing": "impact",
+    "j1_bullets": 9,
+    "summary": "targeted",
+    "headline": "generic",
+    "projects": 1,
+    "order": "coverage"
+   },
+   "full": 13,
+   "of": 13,
+   "total": 0.8897,
+   "grade": "A",
+   "lines": 40
+  },
+  {
+   "cfg": {
+    "selection": "coverage",
+    "j2_bullets": 3,
+    "intern": false,
+    "skills_order": "jd",
+    "skills_first": true,
+    "stuffing": false,
+    "phrasing": "impact",
+    "j1_bullets": 9,
+    "summary": "targeted2",
+    "headline": "generic",
+    "projects": 1,
+    "order": "priority"
+   },
+   "full": 13,
+   "of": 13,
+   "total": 0.8886,
+   "grade": "A",
+   "lines": 41
+  },
+  {
+   "cfg": {
+    "selection": "coverage",
+    "j2_bullets": 3,
+    "intern": false,
+    "skills_order": "jd",
+    "skills_first": true,
+    "stuffing": false,
+    "phrasing": "impact",
+    "j1_bullets": 9,
+    "summary": "tribunal",
+    "headline": "generic",
+    "projects": 0,
+    "order": "coverage"
+   },
+   "full": 13,
+   "of": 13,
+   "total": 0.8879,
+   "grade": "A",
+   "lines": 39
+  }
+ ],
+ "chosen_cfg": {
+  "selection": "coverage",
+  "j2_bullets": 3,
+  "intern": false,
+  "skills_order": "jd",
+  "skills_first": true,
+  "stuffing": false,
+  "phrasing": "mirror",
+  "j1_bullets": 9,
+  "summary": "tribunal",
+  "headline": "generic",
+  "projects": 1,
+  "order": "priority"
+ },
+ "chosen_grade": "A",
+ "chosen_requirements_fully_proven": "13/13",
+ "parse_check": {
+  "pages": 1,
+  "email": true,
+  "phone": true,
+  "name_first": true,
+  "sections_found": [
+   "SUMMARY",
+   "SKILLS",
+   "EXPERIENCE",
+   "PROJECTS",
+   "EDUCATION",
+   "CERTIFICATIONS"
+  ],
+  "bullets_intact": 12,
+  "bullets_total": 12,
+  "dates_found": 2
+ }
+}

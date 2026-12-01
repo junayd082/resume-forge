@@ -1,0 +1,260 @@
+{
+ "_note": "FICTIONAL test candidate. Every fact here is the 'truth'. The generator may only rephrase these facts; each phrasing variant was written to stay inside the fact.",
+ "contact": {
+  "name": "Maya Okafor",
+  "city": "Columbus, OH",
+  "phone": "(555) 014-2290",
+  "email": "maya.okafor@example.com",
+  "linkedin": "linkedin.com/in/maya-okafor-example"
+ },
+ "titles": {
+  "generic": "Data Analyst",
+  "senior": "Senior Data Analyst"
+ },
+ "jobs": [
+  {
+   "id": "J1",
+   "title": "Data Analyst II",
+   "company": "Lakeshore Mutual Insurance",
+   "location": "Columbus, OH",
+   "start": "2022-03",
+   "end": "present"
+  },
+  {
+   "id": "J2",
+   "title": "Data Analyst",
+   "company": "Northgate Retail Group",
+   "location": "Cleveland, OH",
+   "start": "2020-03",
+   "end": "2022-02"
+  },
+  {
+   "id": "J3",
+   "title": "Analytics Intern",
+   "company": "Harbor Transit Authority",
+   "location": "Cleveland, OH",
+   "start": "2019-06",
+   "end": "2019-08"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "job": "J1",
+   "fact": "Built SQL data models in Snowflake with dbt for claims and enrollment data; models feed 6 executive dashboards; cut dashboard refresh from 4 hours to 35 minutes.",
+   "v": {
+    "plain": "Built SQL data models in Snowflake and dbt for claims and enrollment data that feed 6 executive dashboards.",
+    "impact": "Cut executive dashboard refresh time from 4 hours to 35 minutes by rebuilding claims and enrollment data models in Snowflake and dbt.",
+    "mirror": "Built and maintain SQL data models in Snowflake and dbt on claims and enrollment data, cutting refresh of 6 executive dashboards from 4 hours to 35 minutes."
+   }
+  },
+  {
+   "id": "F2",
+   "job": "J1",
+   "fact": "Rewrote slow member-attribution SQL using window functions and CTEs; runtime dropped 70%.",
+   "v": {
+    "plain": "Rewrote member-attribution SQL queries using window functions and CTEs.",
+    "impact": "Reduced member-attribution query runtime 70% by rewriting it with window functions and CTEs.",
+    "mirror": "Optimized member-attribution SQL with window functions and CTEs, reducing query runtime 70%."
+   }
+  },
+  {
+   "id": "F3",
+   "job": "J1",
+   "fact": "Designed A/B tests for member outreach (text vs. call reminders) across 48,000 members; text reminders lifted preventive-visit completion 9% (p<0.01); program expanded statewide.",
+   "v": {
+    "plain": "Designed A/B tests comparing text and phone outreach for 48,000 members.",
+    "impact": "Lifted preventive-visit completion 9% (p<0.01) by designing an A/B test of text vs. phone outreach across 48,000 members; program expanded statewide.",
+    "mirror": "Designed and analyzed A/B tests on member outreach programs (48,000 members); text reminders lifted preventive-visit completion 9% at p<0.01, leading to statewide rollout."
+   }
+  },
+  {
+   "id": "F4",
+   "job": "J1",
+   "fact": "Built Tableau dashboards on claims cost and care-management KPIs used weekly by VP of Care Management and finance leaders.",
+   "v": {
+    "plain": "Built Tableau dashboards for claims cost and care-management KPIs.",
+    "impact": "Gave the VP of Care Management and finance leaders a weekly view of claims cost through Tableau dashboards tracking care-management KPIs.",
+    "mirror": "Designed Tableau dashboards giving leadership weekly visibility into claims cost and care-management KPIs, used by the VP of Care Management and finance."
+   }
+  },
+  {
+   "id": "F5",
+   "job": "J1",
+   "fact": "Built logistic regression and XGBoost member churn model in Python (pandas, scikit-learn); AUC 0.81; used to target 3,200 at-risk members for retention calls.",
+   "v": {
+    "plain": "Built a member churn model in Python using logistic regression and XGBoost.",
+    "impact": "Targeted 3,200 at-risk members for retention calls with a Python churn model (XGBoost, AUC 0.81).",
+    "mirror": "Built a predictive member churn model in Python (pandas, scikit-learn, XGBoost; AUC 0.81) used to target 3,200 at-risk members for retention calls."
+   }
+  },
+  {
+   "id": "F6",
+   "job": "J1",
+   "fact": "Automated monthly HEDIS-style quality reporting with Python and Airflow; saved about 12 analyst hours per month.",
+   "v": {
+    "plain": "Automated monthly quality reporting with Python and Airflow.",
+    "impact": "Saved about 12 analyst hours a month by automating quality reporting with Python and Airflow.",
+    "mirror": "Automated monthly HEDIS-style quality reporting pipelines in Python (pandas) orchestrated with Airflow, saving about 12 analyst hours per month."
+   }
+  },
+  {
+   "id": "F7",
+   "job": "J1",
+   "fact": "Wrote data-quality checks on PHI tables and followed HIPAA minimum-necessary access rules; caught an eligibility-file error affecting 1,100 records before release.",
+   "v": {
+    "plain": "Wrote data-quality checks on PHI tables under HIPAA access rules.",
+    "impact": "Caught an eligibility-file error affecting 1,100 member records before release through data-quality checks on HIPAA-governed PHI tables.",
+    "mirror": "Applied HIPAA minimum-necessary rules in automated data-quality checks on PHI tables, catching an eligibility-file error affecting 1,100 member records before release."
+   }
+  },
+  {
+   "id": "F8",
+   "job": "J1",
+   "fact": "Present quarterly member-retention findings to clinical, product and finance leaders (non-technical audience).",
+   "v": {
+    "plain": "Present quarterly member-retention findings to clinical, product and finance leaders.",
+    "impact": "Shaped retention priorities by presenting quarterly findings to clinical, product and finance leaders in plain language.",
+    "mirror": "Present quarterly member-retention findings to clinical, product and finance leaders, translating analysis for non-technical audiences."
+   }
+  },
+  {
+   "id": "F9",
+   "job": "J1",
+   "fact": "Mentored 2 junior analysts; wrote SQL style guide adopted by the 9-person team.",
+   "v": {
+    "plain": "Mentored 2 junior analysts and wrote the team SQL style guide.",
+    "impact": "Raised code consistency across a 9-person team by writing its SQL style guide; mentored 2 junior analysts.",
+    "mirror": "Mentored 2 junior analysts and authored the SQL style guide adopted by the 9-person analytics team."
+   }
+  },
+  {
+   "id": "F10",
+   "job": "J2",
+   "fact": "Built Power BI sales and inventory dashboards for 140 stores.",
+   "v": {
+    "plain": "Built Power BI sales and inventory dashboards for 140 stores.",
+    "impact": "Gave 140 store managers daily sales and inventory visibility through Power BI dashboards.",
+    "mirror": "Designed Power BI dashboards on sales and inventory KPIs for 140 stores and regional leadership."
+   }
+  },
+  {
+   "id": "F11",
+   "job": "J2",
+   "fact": "Ran cohort analysis on loyalty members; found that members joining via app had 22% higher 6-month retention; informed app-signup campaign.",
+   "v": {
+    "plain": "Ran cohort analyses on loyalty-program members.",
+    "impact": "Found app-acquired loyalty members retained 22% better at 6 months through cohort analysis, shaping the app-signup campaign.",
+    "mirror": "Ran cohort analyses on loyalty member retention, showing app sign-ups retained 22% better at 6 months and informing campaign strategy."
+   }
+  },
+  {
+   "id": "F12",
+   "job": "J2",
+   "fact": "Automated weekly sales reporting in Python (pandas) and SQL Server; replaced 6-hour manual Excel process.",
+   "v": {
+    "plain": "Automated weekly sales reporting with Python and SQL Server.",
+    "impact": "Replaced a 6-hour weekly Excel process by automating sales reporting in Python (pandas) and SQL Server.",
+    "mirror": "Automated weekly reporting in Python (pandas) and SQL, replacing a 6-hour manual Excel process."
+   }
+  },
+  {
+   "id": "F13",
+   "job": "J2",
+   "fact": "Analyzed store foot-traffic sensor data to adjust staffing schedules.",
+   "v": {
+    "plain": "Analyzed store foot-traffic data to adjust staffing schedules.",
+    "impact": "Informed staffing schedules by analyzing store foot-traffic sensor data.",
+    "mirror": "Analyzed foot-traffic data to recommend staffing changes."
+   }
+  },
+  {
+   "id": "F14",
+   "job": "J2",
+   "fact": "Maintained product master data in Excel and fixed SKU mismatches.",
+   "v": {
+    "plain": "Maintained product master data and fixed SKU mismatches.",
+    "impact": "Kept product data accurate by fixing SKU mismatches in the master file.",
+    "mirror": "Maintained product master data quality by resolving SKU mismatches."
+   }
+  },
+  {
+   "id": "F15",
+   "job": "J3",
+   "fact": "Cleaned bus ridership data and built ridership maps in Excel and ArcGIS.",
+   "v": {
+    "plain": "Cleaned ridership data and built ridership maps in Excel and ArcGIS.",
+    "impact": "Supported route planning with ridership maps built from cleaned data in ArcGIS.",
+    "mirror": "Cleaned ridership data and built maps in ArcGIS for planning staff."
+   }
+  }
+ ],
+ "projects": [
+  {
+   "id": "PR1",
+   "name": "Hospital Readmission Risk Model",
+   "stack": "Python, pandas, scikit-learn, public CMS data",
+   "fact": "Personal project: built a 30-day readmission risk model on public CMS data; AUC 0.74.",
+   "v": {
+    "plain": "Built a 30-day hospital readmission risk model on public CMS data (AUC 0.74).",
+    "impact": "Scored 30-day readmission risk on public CMS data with a scikit-learn model (AUC 0.74).",
+    "mirror": "Built a predictive risk-scoring model for 30-day hospital readmissions on public CMS data in Python (scikit-learn; AUC 0.74)."
+   }
+  },
+  {
+   "id": "PR2",
+   "name": "NBA Shot Chart Explorer",
+   "stack": "Python, Streamlit",
+   "fact": "Personal project: Streamlit app visualizing NBA shot charts.",
+   "v": {
+    "plain": "Built a Streamlit app that visualizes NBA shot charts.",
+    "impact": "Built a Streamlit app that visualizes NBA shot charts.",
+    "mirror": "Built a Streamlit app that visualizes NBA shot charts."
+   }
+  }
+ ],
+ "education": [
+  {
+   "degree": "B.S. in Statistics",
+   "school": "Midlands State University",
+   "location": "Columbus, OH",
+   "end": "2019-12",
+   "gpa": "3.6"
+  }
+ ],
+ "certifications": [
+  "Tableau Desktop Specialist (2023)",
+  "dbt Fundamentals (2024)"
+ ],
+ "skills": {
+  "SQL & Data": [
+   "SQL (window functions, CTEs, query optimization)",
+   "Snowflake",
+   "SQL Server",
+   "dbt",
+   "Airflow"
+  ],
+  "Python & Stats": [
+   "Python (pandas, NumPy, scikit-learn)",
+   "XGBoost",
+   "A/B testing",
+   "cohort analysis",
+   "logistic regression"
+  ],
+  "BI & Reporting": [
+   "Tableau",
+   "Power BI",
+   "Excel"
+  ],
+  "Domain": [
+   "Healthcare claims & enrollment",
+   "HIPAA / PHI handling",
+   "member retention"
+  ],
+  "Other": [
+   "ArcGIS",
+   "Streamlit",
+   "Git"
+  ]
+ }
+}

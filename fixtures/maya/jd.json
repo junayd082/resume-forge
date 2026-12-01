@@ -1,0 +1,219 @@
+{
+ "title": "Senior Data Analyst, Member Insights",
+ "company": "Brightwater Health (fictional)",
+ "location": "Remote (US)",
+ "text": "Brightwater Health is hiring a Senior Data Analyst to join our Member Insights team. You will turn claims, enrollment and member engagement data into insights that guide care-management and retention decisions. Responsibilities: build and maintain SQL data models and automated pipelines feeding executive dashboards; design Tableau or Power BI dashboards for leadership; run A/B tests and cohort analyses on member outreach programs; partner with product, clinical and finance stakeholders to define KPIs; present findings to non-technical audiences; ensure data quality and HIPAA-compliant handling of PHI. Required: 4+ years of professional analytics experience; advanced SQL (window functions, CTEs, query optimization); Python (pandas) for analysis and automation; Tableau or Power BI; experience with healthcare or insurance data; strong stakeholder communication. Preferred: Snowflake or another cloud data warehouse; dbt; experimentation / A/B testing and statistical methods; predictive modeling (churn, risk scoring); Airflow or similar orchestration; mentoring junior analysts. Applicants must be authorized to work in the US; bachelor's degree in a quantitative field required.",
+ "knockouts": [
+  {
+   "id": "K1",
+   "text": "Authorized to work in the US",
+   "resume_evidence": false
+  },
+  {
+   "id": "K2",
+   "text": "Bachelor's degree in a quantitative field",
+   "resume_evidence": true,
+   "terms": [
+    "b.s.",
+    "bachelor",
+    "statistics",
+    "mathematics",
+    "economics",
+    "computer science"
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "id": "R1",
+   "type": "required",
+   "text": "4+ years professional analytics experience",
+   "check": "years>=4"
+  },
+  {
+   "id": "R2",
+   "type": "required",
+   "text": "Advanced SQL (window functions, CTEs, optimization)",
+   "terms": [
+    "sql"
+   ],
+   "depth_terms": [
+    "window function",
+    "cte",
+    "optimiz",
+    "query performance",
+    "indexing"
+   ]
+  },
+  {
+   "id": "R3",
+   "type": "required",
+   "text": "Python (pandas) for analysis and automation",
+   "terms": [
+    "python"
+   ],
+   "depth_terms": [
+    "pandas",
+    "automat"
+   ]
+  },
+  {
+   "id": "R4",
+   "type": "required",
+   "text": "Tableau or Power BI dashboards",
+   "terms": [
+    "tableau",
+    "power bi"
+   ],
+   "depth_terms": [
+    "dashboard"
+   ]
+  },
+  {
+   "id": "R5",
+   "type": "required",
+   "text": "Healthcare or insurance data",
+   "terms": [
+    "claims",
+    "healthcare",
+    "insurance",
+    "member",
+    "payer",
+    "clinical",
+    "hipaa"
+   ],
+   "depth_terms": [
+    "claims",
+    "phi",
+    "hipaa"
+   ]
+  },
+  {
+   "id": "R6",
+   "type": "required",
+   "text": "Stakeholder communication / presenting to non-technical audiences",
+   "terms": [
+    "stakeholder",
+    "present",
+    "leadership",
+    "executive"
+   ],
+   "depth_terms": [
+    "present"
+   ]
+  },
+  {
+   "id": "P1",
+   "type": "preferred",
+   "text": "Snowflake or cloud data warehouse",
+   "terms": [
+    "snowflake",
+    "bigquery",
+    "redshift"
+   ],
+   "depth_terms": []
+  },
+  {
+   "id": "P2",
+   "type": "preferred",
+   "text": "dbt",
+   "terms": [
+    "dbt"
+   ],
+   "depth_terms": []
+  },
+  {
+   "id": "P3",
+   "type": "preferred",
+   "text": "A/B testing and statistical methods",
+   "terms": [
+    "a/b",
+    "experiment",
+    "statistical"
+   ],
+   "depth_terms": [
+    "significance",
+    "power",
+    "lift"
+   ]
+  },
+  {
+   "id": "P4",
+   "type": "preferred",
+   "text": "Predictive modeling (churn, risk scoring)",
+   "terms": [
+    "churn",
+    "predictive",
+    "risk scor",
+    "model"
+   ],
+   "depth_terms": [
+    "auc",
+    "precision",
+    "xgboost",
+    "logistic"
+   ]
+  },
+  {
+   "id": "P5",
+   "type": "preferred",
+   "text": "Airflow or orchestration",
+   "terms": [
+    "airflow",
+    "orchestrat"
+   ],
+   "depth_terms": []
+  },
+  {
+   "id": "P6",
+   "type": "preferred",
+   "text": "Mentoring junior analysts",
+   "terms": [
+    "mentor",
+    "onboard",
+    "coach"
+   ],
+   "depth_terms": []
+  },
+  {
+   "id": "D1",
+   "type": "responsibility",
+   "text": "Ensure data quality and HIPAA-compliant handling of PHI",
+   "terms": [
+    "data quality",
+    "hipaa",
+    "phi"
+   ],
+   "depth_terms": [
+    "phi",
+    "hipaa"
+   ]
+  }
+ ],
+ "target_title_terms": [
+  "senior data analyst",
+  "data analyst"
+ ],
+ "core_terms": [
+  "sql",
+  "python",
+  "pandas",
+  "tableau",
+  "power bi",
+  "claims",
+  "member",
+  "dashboard",
+  "kpi",
+  "a/b",
+  "cohort",
+  "snowflake",
+  "dbt",
+  "airflow",
+  "churn",
+  "hipaa",
+  "stakeholder",
+  "data quality",
+  "retention",
+  "care management"
+ ]
+}

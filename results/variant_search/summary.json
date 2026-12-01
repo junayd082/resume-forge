@@ -1,0 +1,13 @@
+{
+ "variants_scored": 55296,
+ "seconds": 246.4,
+ "grade_counts": {
+  "A": 31104,
+  "B": 13824,
+  "C": 10368
+ },
+ "best_total": 0.8931,
+ "top200_spread": 0.0166,
+ "best_keyword_stuffed_rank": 27649,
+ "truth_violations_in_top200": 0
+}

@@ -1,0 +1,19 @@
+{
+  "title": "CRM Analyst (Salesforce)",
+  "company": "Northwind Home Services (fictional)",
+  "text": "Northwind Home Services is hiring a CRM Analyst to own the health and usefulness of our Salesforce org for a 60-person sales and service team. You will keep customer data clean, build the reports and dashboards our sales leaders run the business on, and turn messy manual processes into simple automations. Responsibilities: maintain data quality (deduplication, imports with Data Loader, field standards); build Salesforce reports and dashboards for sales and service leadership; gather requirements from sales reps and managers and translate them into CRM changes; build Flows and validation rules to automate routine work; train users and drive adoption of new features; track pipeline, conversion and customer retention metrics. Required: 3+ years in a customer-facing, sales operations or business operations role working with customer data; hands-on Salesforce experience (reports, dashboards, list views, data cleanup); strong Excel (pivot tables, VLOOKUP/XLOOKUP); experience gathering requirements from business users; experience training or onboarding colleagues on a tool or process. Preferred: Salesforce Certified Administrator; Salesforce Flow or other workflow automation; marketing automation (HubSpot, Pardot, Mailchimp); SQL; experience with pipeline, conversion or churn metrics; change management or process improvement.",
+  "requirements": [
+    {"id": "R1", "type": "required", "text": "3+ years customer-facing / sales ops / business ops role with customer data"},
+    {"id": "R2", "type": "required", "text": "Hands-on Salesforce: reports, dashboards, list views, data cleanup"},
+    {"id": "R3", "type": "required", "text": "Strong Excel: pivot tables, VLOOKUP/XLOOKUP"},
+    {"id": "R4", "type": "required", "text": "Gathering requirements from business users"},
+    {"id": "R5", "type": "required", "text": "Training or onboarding colleagues on a tool or process"},
+    {"id": "R6", "type": "responsibility", "text": "Data quality: dedup, imports, field standards"},
+    {"id": "P1", "type": "preferred", "text": "Salesforce Certified Administrator"},
+    {"id": "P2", "type": "preferred", "text": "Flow / workflow automation"},
+    {"id": "P3", "type": "preferred", "text": "Marketing automation (HubSpot, Pardot, Mailchimp)"},
+    {"id": "P4", "type": "preferred", "text": "SQL"},
+    {"id": "P5", "type": "preferred", "text": "Pipeline, conversion or churn metrics"},
+    {"id": "P6", "type": "preferred", "text": "Change management / process improvement"}
+  ]
+}
