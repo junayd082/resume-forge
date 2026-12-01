@@ -6,13 +6,20 @@ Neutral transcript entries:
   {"role": "tool", "results": [{"id", "name", "content": str}]}
 A provider's complete() returns {"text": str|None, "tool_calls": [...]} .
 """
-import json, os, urllib.request
+import json, os, urllib.request, urllib.error
 
 
 def _post(url, headers, body, timeout=120):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"content-type": "application/json", **headers})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode(errors="replace")[:500]
+        hint = {401: "API key rejected: check it is current and copied fully.",
+                400: "Request refused: often a zero credit balance (add credits in the Console) or a bad model name.",
+                429: "Rate limited: wait a minute and retry."}.get(e.code, "")
+        raise RuntimeError(f"API error {e.code}. {hint}\n{detail}") from None
 
 
 class AnthropicProvider:
