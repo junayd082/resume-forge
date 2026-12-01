@@ -77,7 +77,9 @@ An agent checks every resume line against the vault. It **must call tools** (`lo
 | Auditor | Bad lines caught | True lines wrongly flagged | Missed |
 |---|---|---|---|
 | Lexical baseline (offline, no model) | **10/14** | **0/10** | "define retention KPIs", "automated *all* reporting", a fake Salesforce certification, a fake conference talk |
-| Claude agent with tool calls | *run `make audit-eval-live` with `ANTHROPIC_API_KEY`* | | |
+| **Claude agent with tool calls** (claude-sonnet-5-5) | **14/14** | **0/10** | none. 24/24 verdicts exactly right; 24 tool calls, 0 guardrail violations, 20.4 s |
+
+The agent ran once on Dec 1, 2026, on the author's machine. Read the perfect score with care: it's a single run on a small (24-line) set that was written by the same AI family. The next steps are a larger set written independently, repeated runs, and a second model as the auditor.
 
 The baseline's misses are the point: it matches words, so a fabricated certification that shares words with a real one passes, and so does inflated scope with no numbers in it. Those cases need an agent that reasons about meaning, and the guardrails make sure that agent can't "pass" a line without citing the evidence it actually looked up. The baseline was **not tuned** to this set.
 
@@ -119,7 +121,7 @@ tests/                           pytest suite (runs in CI with LibreOffice)
 
 ## Honest limits
 - The scorers **approximate** how AI screeners grade; they are not any vendor's real system.
-- ChatGPT judgments in the tribunal came from its web interface and are summarized, not raw API logs. The agent's live-model eval is pending an API key.
+- ChatGPT judgments in the tribunal came from its web interface and are summarized, not raw API logs. The agent's live eval is a single run on a 24-line set; bigger, independently written sets are next.
 - Interview training so far: 2 blind episodes, 1 role family. More episodes and real application outcomes (callbacks) are the next step.
 
 ## License
